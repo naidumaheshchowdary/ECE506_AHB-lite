@@ -28,6 +28,6 @@ interface ahb_if (input logic HCLK);
   // the monitor only reads
   clocking mon_cb @(posedge HCLK);
     default input #1step;
-    input HSEL, HADDR, HTRANS, HWRITE, HSIZE, HBURST, HWDATA, HRDATA, HREADY, HRESP, HRESETn;
+    input HSEL, HADDR, HTRANS, HWRITE, HSIZE, HBURST, HWDATA, HRDATA, HREADY, HRESP, HRESETn, cfg_wait;
   endclocking
 endinterface

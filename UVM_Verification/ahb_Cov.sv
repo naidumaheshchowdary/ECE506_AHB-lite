@@ -13,6 +13,7 @@ class ahb_coverage extends uvm_subscriber #(ahb_item);
   endfunction
 
   function void write(ahb_item t);                  // argument must be called 't' in uvm-1.1d
+    if (t.is_reset) return;
     item = t;
     cg.sample();
   endfunction

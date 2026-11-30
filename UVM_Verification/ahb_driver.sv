@@ -26,7 +26,7 @@ class ahb_driver extends uvm_driver #(ahb_item);
   // one transfer, one at a time: address phase, then data phase until HREADY is high
   task drive_one(ahb_item t);
     @(vif.drv_cb);                              // address phase: pins change 1 ns after this edge
-    vif.drv_cb.HSEL      <= 1'b1;
+    vif.drv_cb.HSEL      <= t.hsel;
     vif.drv_cb.HADDR     <= t.haddr;
     vif.drv_cb.HTRANS    <= t.trans;
     vif.drv_cb.HWRITE    <= t.hwrite;

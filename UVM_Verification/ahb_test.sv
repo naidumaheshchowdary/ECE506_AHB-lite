@@ -2,19 +2,63 @@ class ahb_test extends uvm_test;
   `uvm_component_utils(ahb_test)
   ahb_env env;
 
-  function new(string name, uvm_component parent); 
-	super.new(name, parent); 
+  function new(string name, uvm_component parent);
+    super.new(name, parent);
   endfunction
 
-  function void build_phase(uvm_phase phase); 
-	env = ahb_env::type_id::create("env", this); 
+  function void build_phase(uvm_phase phase);
+    env = ahb_env::type_id::create("env", this);
   endfunction
 
   task run_phase(uvm_phase phase);
     write_read_seq seq = write_read_seq::type_id::create("seq");
-    phase.raise_objection(this);        
+    phase.raise_objection(this);
     seq.start(env.agent.sqr);
     #100;                                           // let the last transfer finish
-    phase.drop_objection(this);                      
+    phase.drop_objection(this);
+  endtask
+endclass
+
+// the directed (baseline) set: normal traffic, illegal accesses, cycles that are not transfers
+class ahb_directed_test extends ahb_test;
+  `uvm_component_utils(ahb_directed_test)
+  function new(string name, uvm_component parent);
+    super.new(name, parent);
+  endfunction
+  task run_phase(uvm_phase phase);
+    write_read_seq s1 = write_read_seq::type_id::create("s1");
+    illegal_seq    s2 = illegal_seq   ::type_id::create("s2");
+    ignore_seq     s3 = ignore_seq    ::type_id::create("s3");
+    phase.raise_objection(this);
+    s1.start(env.agent.sqr);
+    s2.start(env.agent.sqr);
+    s3.start(env.agent.sqr);
+    #100;
+    phase.drop_objection(this);
+  endtask
+endclass
+
+// reset between two sequences: the registers must read 0 afterwards
+class ahb_reset_test extends ahb_test;
+  `uvm_component_utils(ahb_reset_test)
+  virtual ahb_if vif;
+  function new(string name, uvm_component parent);
+    super.new(name, parent);
+  endfunction
+  function void build_phase(uvm_phase phase);
+    super.build_phase(phase);
+    if (!uvm_config_db#(virtual ahb_if)::get(this, "", "vif", vif)) `uvm_fatal("NOVIF", "no interface")
+  endfunction
+  task run_phase(uvm_phase phase);
+    pre_rst_seq  s1 = pre_rst_seq ::type_id::create("s1");
+    post_rst_seq s2 = post_rst_seq::type_id::create("s2");
+    phase.raise_objection(this);
+    s1.start(env.agent.sqr);
+    @(posedge vif.HCLK);  #2 vif.HRESETn = 1'b0;    // reset 2 ns after a clock edge, low for 2 edges
+    repeat (2) @(posedge vif.HCLK);
+    #2 vif.HRESETn = 1'b1;
+    s2.start(env.agent.sqr);
+    #100;
+    phase.drop_objection(this);
   endtask
 endclass
