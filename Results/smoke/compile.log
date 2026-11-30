@@ -1,0 +1,16 @@
+QuestaSim-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+Start time: 00:59:28 on Nov 30,2026
+vlog -sv -timescale 1ns/1ps -l compile.log /u/maheshn/ECE506_AHB-lite/RTL/AHB_lite_slave.sv /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv /u/maheshn/ECE506_AHB-lite/Smoke_Test/Smoke_TB.sv 
+-- Compiling module ahb_lite_slave
+-- Compiling module ahb_lite_slave_sva
+** Warning: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv(20): (vlog-13314) Defaulting port 'regs' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: (vlog-13361) /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv(77): No trigger event inferred in disable expression.
+** Warning: (vlog-13361) /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv(78): No trigger event inferred in disable expression.
+-- Compiling package Assertion_sva_sv_unit
+-- Compiling module tb_smoke
+
+Top level modules:
+	tb_smoke
+** Warning: (vlog-2650) 'bind' found in compilation unit scope. Please use -mfcu -cuname to ensure that 'bind' gets elaborated.
+End time: 00:59:29 on Nov 30,2026, Elapsed time: 0:00:01
+Errors: 0, Warnings: 4

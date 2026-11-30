@@ -1,0 +1,74 @@
+Reading pref.tcl
+
+# 2024.2
+
+# vsim -c work.tb_smoke -voptargs="+acc" -assertdebug "+MUT=8" -do "run -all; quit -f" 
+# Start time: 01:17:15 on Nov 30,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.ahb_cu(fast)
+# Loading work.tb_smoke(fast)
+# Loading work.ahb_lite_slave(fast)
+# Loading work.ahb_lite_slave_sva(fast)
+# run -all
+# [545000] FAIL: read of 0xc returned 0xbad00004, expected 0xb0c
+# ** Error: Assertion error.
+#    Time: 545 ns Started: 545 ns  Scope: tb_smoke.dut.u_sva.g_reg[3].a4 File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 70 Expr: $past(HREADY&dp_wr_legal&dp_idx==3)
+# [566000] FAIL: end of run, 0 wait states: register 3 is 0xbad00004, model 0xb0c
+# [655000] FAIL: read of 0xc returned 0xbad00004, expected 0xb0c
+# [1335000] FAIL: IDLE/BUSY/unselected stalled the bus
+# ** Error: Assertion error.
+#    Time: 1335 ns Started: 1335 ns  Scope: tb_smoke.dut.u_sva.a2_idle_okay File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 53 Expr: HREADYOUT
+# [1345000] FAIL: IDLE/BUSY/unselected inserted a wait state
+# ** Error: Assertion error.
+#    Time: 1355 ns Started: 1355 ns  Scope: tb_smoke.dut.u_sva.g_reg[3].a4 File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 70 Expr: $past(HREADY&dp_wr_legal&dp_idx==3)
+# [1365000] FAIL: read of 0xc returned 0xbad00004, expected 0xb0c
+# [1396000] FAIL: end of run, 1 wait states: register 3 is 0xbad00004, model 0xb0c
+# [1525000] FAIL: read of 0xc returned 0xbad00004, expected 0xb0c
+# [2435000] FAIL: IDLE/BUSY/unselected stalled the bus
+# ** Error: Assertion error.
+#    Time: 2435 ns Started: 2435 ns  Scope: tb_smoke.dut.u_sva.a2_idle_okay File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 53 Expr: HREADYOUT
+# [2445000] FAIL: IDLE/BUSY/unselected stalled the bus
+# ** Error: Assertion error.
+#    Time: 2445 ns Started: 2445 ns  Scope: tb_smoke.dut.u_sva.a2_idle_okay File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 53 Expr: HREADYOUT
+# [2455000] FAIL: IDLE/BUSY/unselected inserted a wait state
+# ** Error: Assertion error.
+#    Time: 2465 ns Started: 2465 ns  Scope: tb_smoke.dut.u_sva.g_reg[3].a4 File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 70 Expr: $past(HREADY&dp_wr_legal&dp_idx==3)
+# [2485000] FAIL: read of 0xc returned 0xbad00004, expected 0xb0c
+# [2526000] FAIL: end of run, 2 wait states: register 3 is 0xbad00004, model 0xb0c
+# [2695000] FAIL: read of 0xc returned 0xbad00004, expected 0xb0c
+# [3835000] FAIL: IDLE/BUSY/unselected stalled the bus
+# ** Error: Assertion error.
+#    Time: 3835 ns Started: 3835 ns  Scope: tb_smoke.dut.u_sva.a2_idle_okay File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 53 Expr: HREADYOUT
+# [3845000] FAIL: IDLE/BUSY/unselected stalled the bus
+# ** Error: Assertion error.
+#    Time: 3845 ns Started: 3845 ns  Scope: tb_smoke.dut.u_sva.a2_idle_okay File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 53 Expr: HREADYOUT
+# [3855000] FAIL: IDLE/BUSY/unselected stalled the bus
+# ** Error: Assertion error.
+#    Time: 3855 ns Started: 3855 ns  Scope: tb_smoke.dut.u_sva.a2_idle_okay File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 53 Expr: HREADYOUT
+# [3865000] FAIL: IDLE/BUSY/unselected inserted a wait state
+# ** Error: Assertion error.
+#    Time: 3875 ns Started: 3875 ns  Scope: tb_smoke.dut.u_sva.g_reg[3].a4 File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 70 Expr: $past(HREADY&dp_wr_legal&dp_idx==3)
+# [3905000] FAIL: read of 0xc returned 0xbad00004, expected 0xb0c
+# [3956000] FAIL: end of run, 3 wait states: register 3 is 0xbad00004, model 0xb0c
+# [4006000] FAIL: after stall test: register 3 is 0xbad00004, model 0xb0c
+# tb_smoke: 659 checks, 21 errors
+# FAIL
+# ** Note: $finish    : /u/maheshn/ECE506_AHB-lite/Smoke_Test/Smoke_TB.sv(226)
+#    Time: 4076 ns  Iteration: 0  Instance: /tb_smoke
+# End time: 01:17:15 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 10, Warnings: 0

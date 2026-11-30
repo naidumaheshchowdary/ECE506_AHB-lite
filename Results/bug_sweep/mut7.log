@@ -1,0 +1,153 @@
+Reading pref.tcl
+
+# 2024.2
+
+# vsim -c work.tb_smoke -voptargs="+acc" -assertdebug "+MUT=7" -do "run -all; quit -f" 
+# Start time: 01:17:13 on Nov 30,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.ahb_cu(fast)
+# Loading work.tb_smoke(fast)
+# Loading work.ahb_lite_slave(fast)
+# Loading work.ahb_lite_slave_sva(fast)
+# run -all
+# [305000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 305 ns Started: 295 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [325000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 325 ns Started: 315 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [345000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 345 ns Started: 335 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [365000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 365 ns Started: 355 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [395000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 395 ns Started: 385 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [415000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 415 ns Started: 405 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [435000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 435 ns Started: 425 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [455000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 455 ns Started: 445 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [485000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 485 ns Started: 475 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [505000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 505 ns Started: 495 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [1075000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 1075 ns Started: 1065 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [1095000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 1095 ns Started: 1085 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [1115000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 1115 ns Started: 1105 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [1135000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 1135 ns Started: 1125 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [1175000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 1175 ns Started: 1165 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [1195000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 1195 ns Started: 1185 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [1215000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 1215 ns Started: 1205 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [1235000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 1235 ns Started: 1225 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [1275000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 1275 ns Started: 1265 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [1295000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 1295 ns Started: 1285 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [2135000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 2135 ns Started: 2125 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [2155000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 2155 ns Started: 2145 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [2175000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 2175 ns Started: 2165 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [2195000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 2195 ns Started: 2185 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [2245000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 2245 ns Started: 2235 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [2265000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 2265 ns Started: 2255 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [2285000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 2285 ns Started: 2275 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [2305000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 2305 ns Started: 2295 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [2355000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 2355 ns Started: 2345 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [2375000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 2375 ns Started: 2365 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [3485000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 3485 ns Started: 3475 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [3505000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 3505 ns Started: 3495 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [3525000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 3525 ns Started: 3515 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [3545000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 3545 ns Started: 3535 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [3605000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 3605 ns Started: 3595 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [3625000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 3625 ns Started: 3615 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [3645000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 3645 ns Started: 3635 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [3665000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 3665 ns Started: 3655 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [3725000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 3725 ns Started: 3715 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# [3745000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 3745 ns Started: 3735 ns  Scope: tb_smoke.dut.u_sva.a1_first_then_second File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 48 Expr: HRESP
+# tb_smoke: 659 checks, 40 errors
+# FAIL
+# ** Note: $finish    : /u/maheshn/ECE506_AHB-lite/Smoke_Test/Smoke_TB.sv(226)
+#    Time: 4016 ns  Iteration: 0  Instance: /tb_smoke
+# End time: 01:17:14 on Nov 30,2026, Elapsed time: 0:00:01
+# Errors: 40, Warnings: 0

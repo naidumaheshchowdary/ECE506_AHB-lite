@@ -1,0 +1,101 @@
+Reading pref.tcl
+
+# 2024.2
+
+# vsim -c work.tb_smoke -voptargs="+acc" -assertdebug "+MUT=1" -do "run -all; quit -f" 
+# Start time: 01:17:03 on Nov 30,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.ahb_cu(fast)
+# Loading work.tb_smoke(fast)
+# Loading work.ahb_lite_slave(fast)
+# Loading work.ahb_lite_slave_sva(fast)
+# run -all
+# [295000] FAIL: illegal transfer did not return ERROR
+# [295000] FAIL: ERROR lasted 1 cycles, expected 2
+# [305000] FAIL: illegal transfer did not return ERROR
+# [305000] FAIL: ERROR lasted 1 cycles, expected 2
+# ** Error: Assertion error.
+#    Time: 305 ns Started: 305 ns  Scope: tb_smoke.dut.u_sva.g_reg[0].a4 File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 70 Expr: $past(HREADY&dp_wr_legal&dp_idx==0)
+# ** Error: Assertion error.
+#    Time: 315 ns Started: 315 ns  Scope: tb_smoke.dut.u_sva.g_reg[1].a4 File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 70 Expr: $past(HREADY&dp_wr_legal&dp_idx==1)
+# [445000] FAIL: read of 0x4 returned 0xb14, expected 0xa01
+# [545000] FAIL: read of 0x0 returned 0xb10, expected 0xa00
+# [546000] FAIL: end of run, 0 wait states: register 0 is 0xb10, model 0xa00
+# [546000] FAIL: end of run, 0 wait states: register 1 is 0xb14, model 0xa01
+# [575000] FAIL: read of 0x0 returned 0xb10, expected 0xa00
+# [595000] FAIL: read of 0x4 returned 0xb14, expected 0xa01
+# [1045000] FAIL: first ERROR cycle wrong
+# [1055000] FAIL: illegal transfer did not return ERROR
+# [1065000] FAIL: first ERROR cycle wrong
+# ** Error: Assertion error.
+#    Time: 1065 ns Started: 1065 ns  Scope: tb_smoke.dut.u_sva.g_reg[0].a4 File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 70 Expr: $past(HREADY&dp_wr_legal&dp_idx==0)
+# [1075000] FAIL: illegal transfer did not return ERROR
+# ** Error: Assertion error.
+#    Time: 1085 ns Started: 1085 ns  Scope: tb_smoke.dut.u_sva.g_reg[1].a4 File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 70 Expr: $past(HREADY&dp_wr_legal&dp_idx==1)
+# [1235000] FAIL: read of 0x4 returned 0xb14, expected 0xa01
+# [1365000] FAIL: read of 0x0 returned 0xb10, expected 0xa00
+# [1366000] FAIL: end of run, 1 wait states: register 0 is 0xb10, model 0xa00
+# [1366000] FAIL: end of run, 1 wait states: register 1 is 0xb14, model 0xa01
+# [1405000] FAIL: read of 0x0 returned 0xb10, expected 0xa00
+# [1435000] FAIL: read of 0x4 returned 0xb14, expected 0xa01
+# [2105000] FAIL: first ERROR cycle wrong
+# [2115000] FAIL: first ERROR cycle wrong
+# [2125000] FAIL: illegal transfer did not return ERROR
+# [2125000] FAIL: ERROR lasted 3 cycles, expected 2
+# [2135000] FAIL: first ERROR cycle wrong
+# ** Error: Assertion error.
+#    Time: 2135 ns Started: 2135 ns  Scope: tb_smoke.dut.u_sva.g_reg[0].a4 File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 70 Expr: $past(HREADY&dp_wr_legal&dp_idx==0)
+# [2145000] FAIL: first ERROR cycle wrong
+# [2155000] FAIL: illegal transfer did not return ERROR
+# [2155000] FAIL: ERROR lasted 3 cycles, expected 2
+# ** Error: Assertion error.
+#    Time: 2165 ns Started: 2165 ns  Scope: tb_smoke.dut.u_sva.g_reg[1].a4 File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 70 Expr: $past(HREADY&dp_wr_legal&dp_idx==1)
+# [2335000] FAIL: read of 0x4 returned 0xb14, expected 0xa01
+# [2495000] FAIL: read of 0x0 returned 0xb10, expected 0xa00
+# [2496000] FAIL: end of run, 2 wait states: register 0 is 0xb10, model 0xa00
+# [2496000] FAIL: end of run, 2 wait states: register 1 is 0xb14, model 0xa01
+# [2545000] FAIL: read of 0x0 returned 0xb10, expected 0xa00
+# [2585000] FAIL: read of 0x4 returned 0xb14, expected 0xa01
+# [3475000] FAIL: first ERROR cycle wrong
+# [3485000] FAIL: first ERROR cycle wrong
+# [3495000] FAIL: first ERROR cycle wrong
+# [3505000] FAIL: illegal transfer did not return ERROR
+# [3505000] FAIL: ERROR lasted 4 cycles, expected 2
+# [3515000] FAIL: first ERROR cycle wrong
+# ** Error: Assertion error.
+#    Time: 3515 ns Started: 3515 ns  Scope: tb_smoke.dut.u_sva.g_reg[0].a4 File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 70 Expr: $past(HREADY&dp_wr_legal&dp_idx==0)
+# [3525000] FAIL: first ERROR cycle wrong
+# [3535000] FAIL: first ERROR cycle wrong
+# [3545000] FAIL: illegal transfer did not return ERROR
+# [3545000] FAIL: ERROR lasted 4 cycles, expected 2
+# ** Error: Assertion error.
+#    Time: 3555 ns Started: 3555 ns  Scope: tb_smoke.dut.u_sva.g_reg[1].a4 File: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv Line: 70 Expr: $past(HREADY&dp_wr_legal&dp_idx==1)
+# [3745000] FAIL: read of 0x4 returned 0xb14, expected 0xa01
+# [3935000] FAIL: read of 0x0 returned 0xb10, expected 0xa00
+# [3936000] FAIL: end of run, 3 wait states: register 0 is 0xb10, model 0xa00
+# [3936000] FAIL: end of run, 3 wait states: register 1 is 0xb14, model 0xa01
+# [3945000] FAIL: register changed while HREADY was low
+# [3955000] FAIL: register changed while HREADY was low
+# [3965000] FAIL: register changed while HREADY was low
+# [3986000] FAIL: after stall test: register 0 is 0xb10, model 0xa00
+# tb_smoke: 663 checks, 52 errors
+# FAIL
+# ** Note: $finish    : /u/maheshn/ECE506_AHB-lite/Smoke_Test/Smoke_TB.sv(226)
+#    Time: 4056 ns  Iteration: 0  Instance: /tb_smoke
+# End time: 01:17:04 on Nov 30,2026, Elapsed time: 0:00:01
+# Errors: 8, Warnings: 0
