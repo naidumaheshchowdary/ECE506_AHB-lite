@@ -1,0 +1,7 @@
+nohup: ignoring input
+N=50 MUT=1 caught by 0 of 5 seeds
+N=50 MUT=2 caught by 5 of 5 seeds
+N=50 MUT=3 caught by 1 of 5 seeds
+N=50 MUT=4 caught by 5 of 5 seeds
+N=50 MUT=5 caught by 5 of 5 seeds
+N=50 MUT=7 caught by 5 of 5 seeds

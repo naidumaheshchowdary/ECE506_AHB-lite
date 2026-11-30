@@ -103,3 +103,21 @@ class post_rst_seq extends ahb_base_seq;
     for (int i = 0; i < 4; i++) rd_w(32'h0 + 4*i);                 // every register must read 0 after reset
   endtask
 endclass
+
+// constrained-random traffic: every item is randomized under the constraints in ahb_item
+class ahb_random_seq extends ahb_base_seq;
+  `uvm_object_utils(ahb_random_seq)
+  int unsigned n_items = 200;                       // how many transfers; the test can change it
+  function new(string name = "ahb_random_seq");
+    super.new(name);
+  endfunction
+  task body();
+    ahb_item it;
+    repeat (n_items) begin
+      it = ahb_item::type_id::create("it");
+      start_item(it);
+      if (!it.randomize()) `uvm_fatal("RAND", "randomize() failed: the constraints cannot be solved")
+      finish_item(it);
+    end
+  endtask
+endclass

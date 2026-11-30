@@ -62,3 +62,20 @@ class ahb_reset_test extends ahb_test;
     phase.drop_objection(this);
   endtask
 endclass
+
+// constrained-random test: same environment, only the stimulus changes
+class ahb_random_test extends ahb_test;
+  `uvm_component_utils(ahb_random_test)
+  function new(string name, uvm_component parent);
+    super.new(name, parent);
+  endfunction
+  task run_phase(uvm_phase phase);
+    ahb_random_seq s = ahb_random_seq::type_id::create("s");
+    int unsigned n;
+    if ($value$plusargs("NITEMS=%d", n)) s.n_items = n;
+    phase.raise_objection(this);
+    s.start(env.agent.sqr);
+    #100;
+    phase.drop_objection(this);
+  endtask
+endclass

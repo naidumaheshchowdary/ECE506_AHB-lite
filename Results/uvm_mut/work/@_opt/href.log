@@ -1,6 +1,8 @@
+BEGIN 3:ahb_if:fast__1:work
+    HRESETn :  1:ahb_pkg:fast:work
+    HCLK :  1:ahb_pkg:fast:work
+END 
 BEGIN 3:ahb_if:fast__2:work
-    HREADYOUT :  1:tb_top:fast:work
-    HWRITE :  1:tb_top:fast:work
     HBURST :  1:tb_top:fast:work
     HREADY :  1:tb_top:fast:work
     HSEL :  1:tb_top:fast:work
@@ -12,8 +14,6 @@ BEGIN 3:ahb_if:fast__2:work
     HRESETn :  1:tb_top:fast:work
     cfg_wait :  1:tb_top:fast:work
     HADDR :  1:tb_top:fast:work
-END 
-BEGIN 3:ahb_if:fast__1:work
-    HCLK :  1:ahb_pkg:fast:work
-    HRESETn :  1:ahb_pkg:fast:work
+    HREADYOUT :  1:tb_top:fast:work
+    HWRITE :  1:tb_top:fast:work
 END 

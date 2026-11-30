@@ -1,0 +1,68 @@
+Reading pref.tcl
+
+# 2024.2
+
+# vsim -c work.tb_top -voptargs="+acc" -L mtiUvm "+UVM_TESTNAME=ahb_random_test" "+UVM_NO_RELNOTES" "+MUT=8" "+NITEMS=200" -sv_seed 1 -do "run -all; quit -f" 
+# Start time: 03:14:47 on Nov 30,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.ahb_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.ahb_pkg(fast)
+# Loading work.ahb_cu(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.ahb_if(fast__2)
+# Loading work.ahb_lite_slave(fast)
+# Loading /pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+# run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test ahb_random_test...
+# UVM_ERROR /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_sb.sv(49) @ 1645000: uvm_test_top.env.scb [RDATA] read c8e07aaf at 0000000c, model has 00000000
+# UVM_ERROR /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_sb.sv(49) @ 2265000: uvm_test_top.env.scb [RDATA] read c8e07aaf at 0000000c, model has 00000000
+# UVM_ERROR /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_sb.sv(49) @ 3335000: uvm_test_top.env.scb [RDATA] read 20ee654b at 0000000c, model has 00000000
+# UVM_ERROR /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_sb.sv(49) @ 6375000: uvm_test_top.env.scb [RDATA] read 82ff9e8d at 0000000c, model has 716e74a2
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 8325000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Cov.sv(22) @ 8325000: uvm_test_top.env.cov [COV] functional coverage of cg: 100.00 %
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_sb.sv(55) @ 8325000: uvm_test_top.env.scb [SB] writes 31, reads checked 50, ERROR responses 73, resets 1, mismatches 4
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    6
+# UVM_WARNING :    0
+# UVM_ERROR :    4
+# UVM_FATAL :    0
+# ** Report counts by id
+# [COV]     1
+# [Questa UVM]     2
+# [RDATA]     4
+# [RNTST]     1
+# [SB]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /pkgs/mentor/questa/2024.2/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 8325 ns  Iteration: 54  Instance: /tb_top
+# End time: 03:14:48 on Nov 30,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
