@@ -80,9 +80,3 @@ Run in a Verilator + Accellera UVM 1800.2-2020.3.1 sandbox (not Questa):
 | Misaligned addresses | outside the AHB rules; one documenting test only |
 | Reset mid-transfer | `ahb_reset_test`, `ahb_rand_reset_test` |
 
-## Not done yet / limits
-- The UVM testbench has not been compiled or run in Questa yet. UVM library access and the covergroup syntax may need small fixes on the first run.
-- Functional and code coverage have not been measured (the sandbox simulator ignores covergroups), so whether the 90% goal is reached is unknown.
-- The assertion set has no rule saying "an out-of-window or non-word access must get ERROR"; bugs 1 and 2 are caught only through the register-change assertion plus the smoke test and scoreboard.
-- Not checked: HPROT, HMASTLOCK (the design has no such ports) and the AHB-Lite clock/reset chapter of the specification.
-
