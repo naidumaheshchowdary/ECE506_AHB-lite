@@ -77,6 +77,11 @@ module ahb_lite_slave_sva #(
   a5_reset_zero: assert property (disable iff (1'b0) !HRESETn |-> (regs == '0));
   c5: cover property (disable iff (1'b0) !HRESETn ##1 HRESETn);
 
+  // A6: a selected NONSEQ/SEQ transfer that is not a word access inside the window must get ERROR
+  // (first ERROR cycle: HRESP high, HREADYOUT low, right after the address is accepted)
+  a6_illegal_gets_error: assert property ((HREADY && ap_active && !ap_legal) |=> (HRESP && !HREADYOUT));
+  c6: cover property ((HREADY && ap_active && !ap_legal) ##1 (HRESP && !HREADYOUT));
+
 endmodule
 
 // bind into every instance of the slave; the register file is visible by name
