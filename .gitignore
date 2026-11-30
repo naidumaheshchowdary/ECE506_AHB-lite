@@ -1,0 +1,6 @@
+sim/work/
+sim/*.ucdb
+sim/transcript
+sim/vsim.wlf
+sim/filelist_run.f
+*.vcd
