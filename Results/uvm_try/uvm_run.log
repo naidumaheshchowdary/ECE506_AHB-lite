@@ -1,0 +1,14 @@
+Reading pref.tcl
+
+# 2024.2
+
+# vsim -c work.tb_top -voptargs="+acc" -assertdebug -L mtiUvm "+UVM_TESTNAME=ahb_test" -do "run -all; quit -f" 
+# Start time: 02:45:54 on Nov 30,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Error: (vopt-11) Could not find work.tb_top.
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=1.
+# Error loading design
+# End time: 02:45:55 on Nov 30,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 1

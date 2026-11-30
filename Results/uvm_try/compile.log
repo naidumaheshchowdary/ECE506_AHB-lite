@@ -1,0 +1,21 @@
+QuestaSim-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+Start time: 02:59:59 on Nov 30,2026
+vlog -sv -mfcu -cuname ahb_cu -timescale 1ns/1ps -L mtiUvm "+incdir+/u/maheshn/ECE506_AHB-lite/UVM_Verification" /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_if.sv /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_pkg.sv /u/maheshn/ECE506_AHB-lite/RTL/AHB_lite_slave.sv /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv /u/maheshn/ECE506_AHB-lite/UVM_Verification/tb_top.sv 
+-- Compiling interface ahb_if
+-- Compiling package ahb_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_pkg.sv(3): Using implicit +incdir+/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Compiling module ahb_lite_slave
+-- Compiling module ahb_lite_slave_sva
+** Warning: /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv(20): (vlog-13314) Defaulting port 'regs' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: (vlog-13361) /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv(77): No trigger event inferred in disable expression.
+** Warning: (vlog-13361) /u/maheshn/ECE506_AHB-lite/RTL/Assertion_sva.sv(78): No trigger event inferred in disable expression.
+-- Compiling package ahb_cu
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package ahb_pkg
+-- Compiling module tb_top
+
+Top level modules:
+	tb_top
+End time: 03:00:00 on Nov 30,2026, Elapsed time: 0:00:01
+Errors: 0, Warnings: 3
