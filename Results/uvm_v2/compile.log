@@ -1,5 +1,5 @@
 QuestaSim-64 vlog 2024.2 Compiler 2024.05 May 20 2024
-Start time: 03:42:51 on Nov 30,2026
+Start time: 04:20:16 on Nov 30,2026
 vlog -sv -mfcu -cuname ahb_cu -timescale 1ns/1ps -L mtiUvm "+incdir+/u/maheshn/ECE506_AHB-lite/UVM_Verification" /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_if.sv /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_pkg.sv /u/maheshn/ECE506_AHB-lite/RTL/bug_check/AHB_lite_bug_code.sv /u/maheshn/ECE506_AHB-lite/UVM_Verification/tb_top.sv 
 -- Compiling interface ahb_if
 -- Compiling package ahb_pkg
@@ -13,5 +13,5 @@ vlog -sv -mfcu -cuname ahb_cu -timescale 1ns/1ps -L mtiUvm "+incdir+/u/maheshn/E
 
 Top level modules:
 	tb_top
-End time: 03:42:52 on Nov 30,2026, Elapsed time: 0:00:01
+End time: 04:20:18 on Nov 30,2026, Elapsed time: 0:00:02
 Errors: 0, Warnings: 0

@@ -13,7 +13,7 @@ class ahb_coverage extends uvm_subscriber #(ahb_item);
     option.per_instance = 1;
     cp_dir  : coverpoint is_wr { bins read = {0}; bins write = {1}; }
     cp_rg   : coverpoint rg;                                          // reg0..reg3, near, far
-    cp_sz   : coverpoint sz { bins sz_byte = {0}; bins sz_half = {1}; bins sz_word = {2}; }
+    cp_sz   : coverpoint sz { bins sz_byte = {0}; bins sz_half = {1}; bins sz_word = {2}; bins sz_wide = {[3:7]}; }
     cp_resp : coverpoint err { bins okay = {0}; bins error = {1}; }
     cp_b2b  : coverpoint b2b { bins alone = {0}; bins back_to_back = {1}; }
     x_dir_rg : cross cp_dir, cp_rg;
@@ -60,6 +60,12 @@ class ahb_coverage extends uvm_subscriber #(ahb_item);
   bit nz[4];       // shadow: register idx is non-zero
   bit stale[4];    // register idx held non-zero data at the last reset and has not been touched since
 
+  // wait states added by another slave while this slave is idle
+  covergroup cg_other with function sample(bit [1:0] w);
+    option.per_instance = 1;
+    cp_w : coverpoint w { bins w0 = {0}; bins w1 = {1}; bins w2 = {2}; bins w3 = {3}; }
+  endgroup
+
   function new(string name, uvm_component parent);
     super.new(name, parent);
     cg_xfer    = new();
@@ -68,6 +74,7 @@ class ahb_coverage extends uvm_subscriber #(ahb_item);
     cg_ignored = new();
     cg_reset   = new();
     cg_stale   = new();
+    cg_other   = new();
   endfunction
 
   function void write(ahb_item t);                  // argument must be called 't' in uvm-1.1d
@@ -80,6 +87,7 @@ class ahb_coverage extends uvm_subscriber #(ahb_item);
     end
     if (t.is_ignored) begin
       cg_ignored.sample(t.trans, t.hsel);
+      if (!t.hsel && t.trans[1]) cg_other.sample(t.wait_cycles > 3 ? 3 : t.wait_cycles);
       return;
     end
     rg = region_of(t.haddr);
@@ -107,6 +115,6 @@ class ahb_coverage extends uvm_subscriber #(ahb_item);
     `uvm_info("COV", $sformatf("xfer %0.1f%%  legal %0.1f%%  illegal %0.1f%%  ignored %0.1f%%  reset %0.1f%%",
               cg_xfer.get_inst_coverage(), cg_legal.get_inst_coverage(), cg_illegal.get_inst_coverage(),
               cg_ignored.get_inst_coverage(), cg_reset.get_inst_coverage()), UVM_LOW)
-    `uvm_info("COV", $sformatf("stale-after-reset %0.1f%%", cg_stale.get_inst_coverage()), UVM_LOW)
+    `uvm_info("COV", $sformatf("stale-after-reset %0.1f%%  other-slave-waits %0.1f%%", cg_stale.get_inst_coverage(), cg_other.get_inst_coverage()), UVM_LOW)
   endfunction
 endclass

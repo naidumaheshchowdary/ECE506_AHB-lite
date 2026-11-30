@@ -1,0 +1,52 @@
+QuestaSim-64 vcover 2024.2 Coverage Utility 2024.05 May 20 2024
+Start time: 04:13:05 on Nov 30,2026
+vcover report -codeAll imp.ucdb 
+Coverage Report Summary Data by instance
+
+=================================================================================
+=== Instance: /tb_top/ahb
+=== Design Unit: work.ahb_if
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      2         2         0   100.00%
+    Statements                      31        31         0   100.00%
+    Toggles                        240       222        18    92.50%
+
+=================================================================================
+=== Instance: /tb_top/dut
+=== Design Unit: work.ahb_lite_slave
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        16        15         1    93.75%
+    Conditions                       4         3         1    75.00%
+    Expressions                      6         6         0   100.00%
+    Statements                      28        28         0   100.00%
+    Toggles                        520       496        24    95.38%
+
+=================================================================================
+=== Instance: /tb_top
+=== Design Unit: work.tb_top
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       8         8         0   100.00%
+    Toggles                          2         2         0   100.00%
+
+=================================================================================
+=== Instance: /ahb_pkg
+=== Design Unit: work.ahb_pkg
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                       225        94       131    41.77%
+    Conditions                      54        28        26    51.85%
+    Expressions                      4         3         1    75.00%
+    Statements                     411       273       138    66.42%
+
+
+Total Coverage By Instance (filtered view): 71.19%
+
+End time: 04:13:05 on Nov 30,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

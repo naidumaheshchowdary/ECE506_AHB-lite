@@ -1,0 +1,11 @@
+Reading pref.tcl
+
+# 2024.2
+
+# coverage read -dataset base base.ucdb
+# base.ucdb opened as coverage dataset "base"
+# set SRC /u/maheshn/ECE506_AHB-lite/RTL/AHB_lite_slave.sv
+# /u/maheshn/ECE506_AHB-lite/RTL/AHB_lite_slave.sv
+#  do /u/maheshn/ECE506_AHB-lite/Sim/exclusions.do
+#  coverage save base_excl.ucdb
+#  quit -f

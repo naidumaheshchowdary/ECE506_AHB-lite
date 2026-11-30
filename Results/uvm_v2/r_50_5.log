@@ -3,7 +3,7 @@ Reading pref.tcl
 # 2024.2
 
 # vsim -c work.tb_top -coverage -L mtiUvm "+UVM_TESTNAME=ahb_reset_traffic_test" "+UVM_NO_RELNOTES" "+NITEMS=50" -sv_seed 5 -do "coverage save -onexit r_50_5.ucdb; run -all; quit -f" 
-# Start time: 03:45:31 on Nov 30,2026
+# Start time: 04:22:56 on Nov 30,2026
 # ** Note: (vsim-8009) Loading existing optimized design _opt1
 # //  Questa Sim-64
 # //  Version 2024.2 linux_x86_64 May 20 2024
@@ -41,11 +41,11 @@ Reading pref.tcl
 # UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
 # UVM_INFO @ 0: reporter [RNTST] Running test ahb_reset_traffic_test...
 # UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 2525000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
-# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_driver.sv(70) @ 2525000: uvm_test_top.env.agent.drv [DRV] items driven 82
-# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_mon.sv(89) @ 2525000: uvm_test_top.env.agent.mon [MON] transfers 63, ignored cycles 13, resets 9
-# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Cov.sv(107) @ 2525000: uvm_test_top.env.cov [COV] xfer 94.1%  legal 91.4%  illegal 85.0%  ignored 100.0%  reset 66.7%
-# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Cov.sv(110) @ 2525000: uvm_test_top.env.cov [COV] stale-after-reset 100.0%
-# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_sb.sv(63) @ 2525000: uvm_test_top.env.scb [SB] writes 12, reads checked 41, ERROR responses 10, ignored cycles 13, resets 9, mismatches 0
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_driver.sv(84) @ 2525000: uvm_test_top.env.agent.drv [DRV] items driven 82, other-slave stalls 2
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_mon.sv(89) @ 2525000: uvm_test_top.env.agent.mon [MON] transfers 64, ignored cycles 12, resets 9
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Cov.sv(115) @ 2525000: uvm_test_top.env.cov [COV] xfer 89.6%  legal 92.2%  illegal 77.5%  ignored 100.0%  reset 66.7%
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Cov.sv(118) @ 2525000: uvm_test_top.env.cov [COV] stale-after-reset 100.0%  other-slave-waits 50.0%
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_sb.sv(63) @ 2525000: uvm_test_top.env.scb [SB] writes 13, reads checked 40, ERROR responses 11, ignored cycles 12, resets 9, mismatches 0
 # 
 # --- UVM Report Summary ---
 # 
@@ -65,5 +65,5 @@ Reading pref.tcl
 # ** Note: $finish    : /pkgs/mentor/questa/2024.2/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
 #    Time: 2525 ns  Iteration: 54  Instance: /tb_top
 # Saving coverage database on exit...
-# End time: 03:45:33 on Nov 30,2026, Elapsed time: 0:00:02
+# End time: 04:22:58 on Nov 30,2026, Elapsed time: 0:00:02
 # Errors: 0, Warnings: 1

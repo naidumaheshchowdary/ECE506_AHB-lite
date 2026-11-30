@@ -1,0 +1,184 @@
+=== Instance: /tb_top/dut
+=== Design Unit: work.ahb_lite_slave
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        16        14         2    87.50%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File /u/maheshn/ECE506_AHB-lite/RTL/AHB_lite_slave.sv
+------------------------------------IF Branch------------------------------------
+    47                                      1660     Count coming in to IF
+    47              1                       1439     
+                                             221     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    48                                      1439     Count coming in to IF
+    48              1                        875     
+    51              1                        564     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    50                                       875     Count coming in to IF
+    50              1                        529     
+                                             346     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    59                                      1713     Count coming in to IF
+    59              1                         54     
+    67              1                        915     
+    78              1                        744     
+                                         ***0***     All False Count
+Branch totals: 3 hits of 4 branches = 75.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                       915     Count coming in to IF
+    69              1                        151     
+                                             764     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    80                                       744     Count coming in to IF
+    80              1                        462     
+    82              1                        282     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    81                                       462     Count coming in to IF
+    81              1                        462     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       4         3         1    75.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/dut --
+
+  File /u/maheshn/ECE506_AHB-lite/RTL/AHB_lite_slave.sv
+----------------Focused Condition View-------------------
+Line       69 Item    1  ((dp_active && dp_legal) && dp_write)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       81 Item    1  (wait_cnt != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+       Input Term   Covered  Reason for no coverage   Hint
+      -----------  --------  -----------------------  --------------
+  (wait_cnt != 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (wait_cnt != 0)_0     -                             
+  Row   2:          5  (wait_cnt != 0)_1     -                             
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      6         6         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut --
+
+  File /u/maheshn/ECE506_AHB-lite/RTL/AHB_lite_slave.sv
+----------------Focused Expression View-----------------
+Line       31 Item    1  (HSEL & HTRANS[1])
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       32 Item    1  ((ap_active & (HSIZE == 2)) & (HADDR[31:4] == 0))
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       49 Item    1  (wait_cnt == 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      28        28         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File /u/maheshn/ECE506_AHB-lite/RTL/AHB_lite_slave.sv
+    31              1                        358     
+    32              1                        835     
+    43              1                       1660     
+    44              1                       1660     
+    45              1                       1660     
+    46              1                       1660     
+    49              1                        875     
+    50              1                        529     
+    52              1                        564     
+    53              1                        564     
+    58              1                       1713     
+    60              1                         54     
+    61              1                         54     
+    62              1                         54     
+    63              1                         54     
+    64              1                         54     
+    65              1                         54     
+    66              1                         54     
+    70              1                        151     
+    72              1                        915     
+    73              1                        915     
+    74              1                        915     
+    75              1                        915     
+    76              1                        915     
+    77              1                        915     
+    81              1                        462     
+    83              1                        282     
+    90              1                        116     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        532       490        42    92.10%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /tb_top/dut --
+
+                                              Node      1H->0L      0L->1H       0L->Z       Z->0L       1H->Z       Z->H1     ExtMode  "Coverage"
+                                              ---------------------------------------------------------------------------------------------------
+                                        HADDR[0-1]           0           0           0           0           0           0           3        0.00 
+                                       HBURST[0-2]           0           0           0           0           0           0           3        0.00 
+                                          HSIZE[2]           0           0           0           0           0           0           3        0.00 
+                                            unused           0           0           0           0           0           0           3        0.00 
+
+========
+(n*) - Number was not used in coverage calculations performed by extended toggle algorithms.
+
+Extended Toggle Coverage Calculation Criteria:
+-----------------------------------------------
+	ExtMode 1: 0L->1H & 1H->0L & any one 'Z' transition (to/from 'Z').
+	ExtMode 2: 0L->1H & 1H->0L & one transition to 'Z' & one transition from 'Z'.
+	ExtMode 3: 0L->1H & 1H->0L & all 'Z' transitions.
+========
+
+Total Node Count     =        252 
+Toggled Node Count   =        245 
+Untoggled Node Count =          7 
+
+Toggle Coverage      =      92.10% (490 of 532 bins)
+
+=================================================================================

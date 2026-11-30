@@ -1,85 +1,85 @@
 ### single runs, real design (MUT=0)
 == dir (ahb_directed_test, seed 1, 0 items)
-items driven 22
+items driven 22, other-slave stalls 0
 transfers 19, ignored cycles 3, resets 1
-xfer 92.0%  legal 82.8%  illegal 58.8%  ignored 75.0%  reset 33.3%
-stale-after-reset 0.0%
+xfer 87.5%  legal 82.8%  illegal 58.8%  ignored 75.0%  reset 33.3%
+stale-after-reset 0.0%  other-slave-waits 25.0%
 writes 7, reads checked 7, ERROR responses 5, ignored cycles 3, resets 1, mismatches 0
 # UVM_ERROR :    0
 # UVM_FATAL :    0
 == rst (ahb_reset_test, seed 1, 0 items)
-items driven 8
+items driven 8, other-slave stalls 0
 transfers 8, ignored cycles 0, resets 2
-xfer 67.4%  legal 62.5%  illegal 0.0%  ignored 0.0%  reset 33.3%
-stale-after-reset 100.0%
+xfer 65.6%  legal 62.5%  illegal 0.0%  ignored 0.0%  reset 33.3%
+stale-after-reset 100.0%  other-slave-waits 0.0%
 writes 4, reads checked 4, ERROR responses 0, ignored cycles 0, resets 2, mismatches 0
 # UVM_ERROR :    0
 # UVM_FATAL :    0
 == rnd1 (ahb_random_test, seed 1, 200 items)
-items driven 200
-transfers 154, ignored cycles 44, resets 1
-xfer 99.3%  legal 99.2%  illegal 100.0%  ignored 100.0%  reset 33.3%
-stale-after-reset 0.0%
-writes 31, reads checked 50, ERROR responses 73, ignored cycles 44, resets 1, mismatches 0
+items driven 200, other-slave stalls 11
+transfers 152, ignored cycles 47, resets 1
+xfer 99.5%  legal 99.2%  illegal 100.0%  ignored 100.0%  reset 33.3%
+stale-after-reset 0.0%  other-slave-waits 100.0%
+writes 34, reads checked 48, ERROR responses 70, ignored cycles 47, resets 1, mismatches 0
 # UVM_ERROR :    0
 # UVM_FATAL :    0
 == rtr1 (ahb_reset_traffic_test, seed 1, 200 items)
-items driven 232
-transfers 175, ignored cycles 39, resets 9
-xfer 99.3%  legal 98.4%  illegal 100.0%  ignored 100.0%  reset 100.0%
-stale-after-reset 100.0%
-writes 30, reads checked 77, ERROR responses 68, ignored cycles 39, resets 9, mismatches 0
+items driven 232, other-slave stalls 11
+transfers 170, ignored cycles 45, resets 9
+xfer 99.5%  legal 99.2%  illegal 100.0%  ignored 100.0%  reset 100.0%
+stale-after-reset 100.0%  other-slave-waits 100.0%
+writes 30, reads checked 74, ERROR responses 66, ignored cycles 45, resets 9, mismatches 0
 # UVM_ERROR :    0
 # UVM_FATAL :    0
 
 ### merged functional coverage
-base:  Covergroup Bins 123 81 42 65.85% TOTAL COVERGROUP COVERAGE: 74.17% COVERGROUP TYPES: 6 
-imp:  Covergroup Bins 123 121 2 98.37% TOTAL COVERGROUP COVERAGE: 99.75% COVERGROUP TYPES: 6 
+base:  Covergroup Bins 134 82 52 61.19% TOTAL COVERGROUP COVERAGE: 66.50% COVERGROUP TYPES: 7 
+imp:  Covergroup Bins 134 132 2 98.50% TOTAL COVERGROUP COVERAGE: 99.81% COVERGROUP TYPES: 7 
 
 ### seeded-bug matrix (seed 1, 200 items)
 bug   directed      reset         random        reset_traffic
 MUT=0  --  --  --  --
 MUT=1  caught(3)  --  caught(1)  caught(1)
-MUT=2  caught(3)  --  caught(51)  caught(41)
-MUT=3  caught(1)  --  caught(29)  caught(17)
-MUT=4  caught(6)  --  caught(62)  caught(56)
-MUT=5  caught(5)  --  caught(73)  caught(70)
-MUT=6  --  caught(1)  --  caught(3)
-MUT=7  caught(5)  --  caught(73)  caught(68)
+MUT=2  caught(3)  --  caught(42)  caught(39)
+MUT=3  caught(1)  --  caught(14)  caught(10)
+MUT=4  caught(6)  --  caught(65)  caught(61)
+MUT=5  caught(5)  --  caught(70)  caught(67)
+MUT=6  --  caught(1)  --  caught(4)
+MUT=7  caught(5)  --  caught(70)  caught(66)
 MUT=8  caught(1)  --  caught(19)  caught(19)
-MUT=9  caught(3)  --  caught(28)  caught(24)
-MUT=10  caught(1)  --  caught(28)  caught(14)
+MUT=9  caught(3)  --  caught(27)  caught(19)
+MUT=10  caught(1)  --  caught(20)  caught(16)
 
 ### coverage vs effort (random + reset), cumulative over seeds 1..5
-25,1,78.25%,78/123,2.6
-25,2,94.78%,97/123,5.1
-25,3,97.67%,107/123,7.7
-25,4,98.32%,112/123,10.2
-25,5,98.97%,117/123,12.8
-50,1,81.96%,89/123,2.6
-50,2,98.32%,112/123,5.1
-50,3,98.98%,115/123,7.7
-50,4,99.36%,118/123,10.3
-50,5,99.75%,121/123,12.8
-100,1,93.33%,107/123,2.7
-100,2,99.47%,119/123,5.3
-100,3,99.86%,122/123,8.0
-100,4,100.00%,123/123,10.6
-100,5,100.00%,123/123,13.3
-200,1,99.62%,120/123,2.6
-200,2,100.00%,123/123,5.2
-200,3,100.00%,123/123,7.8
-200,4,100.00%,123/123,10.4
-200,5,100.00%,123/123,12.9
-400,1,100.00%,123/123,2.6
-400,2,100.00%,123/123,5.2
-400,3,100.00%,123/123,7.8
-400,4,100.00%,123/123,10.4
-400,5,100.00%,123/123,13.0
+25,1,66.30%,81/134,2.6
+25,2,83.16%,98/134,5.2
+25,3,86.27%,113/134,7.7
+25,4,91.48%,118/134,10.1
+25,5,95.46%,123/134,12.8
+50,1,85.61%,102/134,2.5
+50,2,94.76%,118/134,4.9
+50,3,95.46%,123/134,7.5
+50,4,95.79%,126/134,10.1
+50,5,99.44%,128/134,12.6
+100,1,98.15%,118/134,2.5
+100,2,99.36%,127/134,4.9
+100,3,99.51%,129/134,7.6
+100,4,99.92%,133/134,10.2
+100,5,99.92%,133/134,12.8
+200,1,99.81%,132/134,2.6
+200,2,100.00%,134/134,5.0
+200,3,100.00%,134/134,7.6
+200,4,100.00%,134/134,10.2
+200,5,100.00%,134/134,12.8
+400,1,100.00%,134/134,2.6
+400,2,100.00%,134/134,5.2
+400,3,100.00%,134/134,7.8
+400,4,100.00%,134/134,10.4
+400,5,100.00%,134/134,13.0
 
 ### simulated end time per run length (seed 1)
-N=25  Time: 2375 ns
-N=50  Time: 2555 ns
-N=100  Time: 2675 ns
-N=200  Time: 4385 ns
-N=400  Time: 8345 ns
+N=25  Time: 2415 ns
+N=50  Time: 2575 ns
+N=100  Time: 2755 ns
+N=200  Time: 4665 ns
+N=400  Time: 8635 ns

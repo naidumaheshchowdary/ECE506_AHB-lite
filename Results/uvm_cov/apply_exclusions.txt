@@ -1,0 +1,24 @@
+=== base, raw
+    Branches                        16        14         2    87.50%
+    Conditions                       4         3         1    75.00%
+    Expressions                      6         6         0   100.00%
+    Statements                      28        28         0   100.00%
+    Toggles                       1008       271       737    26.88%
+=== base, after the 3 justified exclusions
+    Branches                        14        13         1    92.85%
+    Conditions                       3         3         0   100.00%
+    Expressions                      6         6         0   100.00%
+    Statements                      28        28         0   100.00%
+    Toggles                        984       271       713    27.54%
+=== imp, raw
+    Branches                        16        15         1    93.75%
+    Conditions                       4         3         1    75.00%
+    Expressions                      6         6         0   100.00%
+    Statements                      28        28         0   100.00%
+    Toggles                        520       496        24    95.38%
+=== imp, after the 3 justified exclusions
+    Branches                        14        14         0   100.00%
+    Conditions                       3         3         0   100.00%
+    Expressions                      6         6         0   100.00%
+    Statements                      28        28         0   100.00%
+    Toggles                        496       496         0   100.00%

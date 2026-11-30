@@ -26,7 +26,7 @@ class ahb_scoreboard extends uvm_subscriber #(ahb_item);
 
     if (t.is_ignored) begin                         // IDLE, BUSY or HSEL low: zero-wait OKAY, nothing changes
       n_ign++;
-      if (t.wait_cycles != 0 || t.hresp_cycles != 0)
+      if ((t.hsel && t.wait_cycles != 0) || t.hresp_cycles != 0)   // HSEL low: the waits belong to another slave
         fail("IGN", $sformatf("ignored cycle (trans=%0b hsel=%0b) got %0d wait cycles and %0d HRESP cycles",
                               t.trans, t.hsel, t.wait_cycles, t.hresp_cycles));
       return;

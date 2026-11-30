@@ -11,6 +11,7 @@ class ahb_item extends uvm_sequence_item;
   rand bit [2:0]  hsize;        // 000 byte, 001 halfword, 010 word
   rand bit [31:0] hwdata;
   rand bit [1:0]  cfg_wait;     // wait states the DUT inserts for a legal transfer (test input, not an AHB signal)
+  rand bit [1:0]  ext_wait;     // wait states another slave adds when this transfer is for it (hsel = 0)
 
   // knobs that only steer the address constraint (not sent on the bus)
   rand bit        in_win;       // 1 = address inside the 16-byte register window
@@ -30,11 +31,13 @@ class ahb_item extends uvm_sequence_item;
   // ---- constraints (used when a sequence calls randomize(); directed sequences set fields by hand) ----
   constraint c_trans { trans dist { 2'b10 := 85, 2'b00 := 8, 2'b01 := 7 }; }
   constraint c_hsel  { hsel  dist { 1'b1  := 90, 1'b0  := 10 }; }
-  constraint c_size  { hsize dist { 3'b010 := 70, 3'b001 := 15, 3'b000 := 15 }; }
+  constraint c_ext   { if (hsel == 1'b0) ext_wait dist { 2'd0 := 40, 2'd1 := 20, 2'd2 := 20, 2'd3 := 20 };
+                       else ext_wait == 2'd0; }
+  constraint c_size  { hsize dist { 3'b010 := 70, 3'b001 := 12, 3'b000 := 12, [3'b011:3'b111] :/ 6 }; }
   constraint c_region { in_win dist { 1'b1 := 75, 1'b0 := 25 };
                         near   dist { 1'b1 := 60, 1'b0 := 40 }; }
   constraint c_addr {
-    haddr[1:0] == 2'b00;
+    haddr[1:0] dist { 2'b00 := 90, [2'b01:2'b11] :/ 10 };   // the DUT ignores bits [1:0]
     if (in_win) {
       haddr[31:4] == BASE_ADDR[31:4];
     } else {
