@@ -22,7 +22,7 @@ interface ahb_if (input logic HCLK);
   clocking drv_cb @(posedge HCLK);
     default input #1step output #1;
     output HSEL, HADDR, HTRANS, HWRITE, HSIZE, HBURST, HWDATA, cfg_wait;
-    input  HRDATA, HREADY, HRESP;
+    input  HRDATA, HREADY, HRESP, HRESETn;
   endclocking
 
   // the monitor only reads

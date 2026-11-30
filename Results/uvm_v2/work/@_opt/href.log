@@ -1,0 +1,19 @@
+BEGIN 3:ahb_if:fast__2:work
+    HREADY :  1:tb_top:fast:work
+    HSEL :  1:tb_top:fast:work
+    HRDATA :  1:tb_top:fast:work
+    HTRANS :  1:tb_top:fast:work
+    HRESP :  1:tb_top:fast:work
+    HSIZE :  1:tb_top:fast:work
+    HWDATA :  1:tb_top:fast:work
+    HRESETn :  1:tb_top:fast:work
+    cfg_wait :  1:tb_top:fast:work
+    HADDR :  1:tb_top:fast:work
+    HREADYOUT :  1:tb_top:fast:work
+    HWRITE :  1:tb_top:fast:work
+    HBURST :  1:tb_top:fast:work
+END 
+BEGIN 3:ahb_if:fast__1:work
+    HRESETn :  1:ahb_pkg:fast:work
+    HCLK :  1:ahb_pkg:fast:work
+END 
