@@ -1,16 +1,8 @@
 m255
 K4
 z2
-Z0 !s12c _opt1
-Z1 !s99 nomlopt
-R0
-R1
-R0
-R1
-R0
-R1
 !s12c _opt
-R1
+Z0 !s99 nomlopt
 !s11f vlog 2024.2 2024.05, May 20 2024
 13
 !s112 1.1
@@ -18,46 +10,29 @@ R1
 !i10e 25
 !i10f 100
 cModel Technology
-Z2 d/u/maheshn/ECE506_AHB-lite/Results/uvm_v2
+Z1 d/u/maheshn/ECE506_AHB-lite/Results/uvm_v2
 T_opt
-Z3 !s11d ahb_pkg /u/maheshn/ECE506_AHB-lite/Results/uvm_v2/work 1 ahb_if 1 /u/maheshn/ECE506_AHB-lite/Results/uvm_v2/work 
-Z4 !s11d uvm_pkg /pkgs/mentor/questa/2024.2/questasim/uvm-1.1d 1 ahb_if 1 /u/maheshn/ECE506_AHB-lite/Results/uvm_v2/work 
-!s110 1796037997
-VkC0To2:3VYFYRefLd`f`K3
-Z5 04 6 4 work tb_top fast 0
-=1-000ae431a4f1-6b0d5d6b-b9a6f-24f9f3
-R1
-Z6 !s12f OEM100
-Z7 !s12b OEM100
-Z8 !s124 OEM100
-Z9 !s135 nogc
-o-quiet -auto_acc_if_foreign -work work -L mtiUvm +acc
-Z10 tCvgOpt 0
-n@_opt
-Z11 OL;O;2024.2;79
-R2
-T_opt1
-R3
-R4
-!s110 1796038293
-VcidfV2PHjn0NP<kaX@h:Y0
-R5
-=1-000ae431a4f1-6b0d5e94-a6bf8-2532f1
-R1
-R6
-R7
-R8
-R9
+!s11d ahb_pkg /u/maheshn/ECE506_AHB-lite/Results/uvm_v2/work 1 ahb_if 1 /u/maheshn/ECE506_AHB-lite/Results/uvm_v2/work 
+!s11d uvm_pkg /pkgs/mentor/questa/2024.2/questasim/uvm-1.1d 1 ahb_if 1 /u/maheshn/ECE506_AHB-lite/Results/uvm_v2/work 
+!s110 1796038742
+Vb@;>5=6gc0@Q[74omdV`:0
+04 6 4 work tb_top fast 0
+=1-000ae431a4f1-6b0d6054-c882d-25966c
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+!s135 nogc
 o-quiet -auto_acc_if_foreign -work work -L mtiUvm
-R10
-n@_opt1
-R11
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2024.2;79
 Xahb_cu
-Z12 2/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_if.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_pkg.sv|/u/maheshn/ECE506_AHB-lite/RTL/bug_check/AHB_lite_bug_code.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/tb_top.sv
-Z13 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
-Z14 DXx6 mtiUvm 7 uvm_pkg 0 22 MiVhEBb9cnBN5^J=<XBKI2
-Z15 DXx4 work 7 ahb_pkg 0 22 U<k`G5GzT_:4NJbn<WO781
-Z16 !s110 1796037993
+Z3 2/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_if.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_pkg.sv|/u/maheshn/ECE506_AHB-lite/RTL/bug_check/AHB_lite_bug_code.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/tb_top.sv
+Z4 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z5 DXx6 mtiUvm 7 uvm_pkg 0 22 MiVhEBb9cnBN5^J=<XBKI2
+Z6 DXx4 work 7 ahb_pkg 0 22 L@8?hm:V9BHUjIXz3d7n;3
+Z7 !s110 1796038738
 VcibS]OGJ]A=_7nfYCiJJ20
 r1
 !s85 0
@@ -66,108 +41,104 @@ r1
 IcibS]OGJ]A=_7nfYCiJJ20
 !i103 1
 S1
-R2
-Z17 w1796037777
-Z18 8/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_if.sv
-Z19 F/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_if.sv
-Z20 8/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_pkg.sv
-Z21 F/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_pkg.sv
-Z22 8/u/maheshn/ECE506_AHB-lite/RTL/bug_check/AHB_lite_bug_code.sv
-Z23 F/u/maheshn/ECE506_AHB-lite/RTL/bug_check/AHB_lite_bug_code.sv
-Z24 8/u/maheshn/ECE506_AHB-lite/UVM_Verification/tb_top.sv
-Z25 F/u/maheshn/ECE506_AHB-lite/UVM_Verification/tb_top.sv
-Z26 F/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+R1
+Z8 w1796037777
+Z9 8/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_if.sv
+Z10 F/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_if.sv
+Z11 8/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_pkg.sv
+Z12 F/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_pkg.sv
+Z13 8/u/maheshn/ECE506_AHB-lite/RTL/bug_check/AHB_lite_bug_code.sv
+Z14 F/u/maheshn/ECE506_AHB-lite/RTL/bug_check/AHB_lite_bug_code.sv
+Z15 8/u/maheshn/ECE506_AHB-lite/UVM_Verification/tb_top.sv
+Z16 F/u/maheshn/ECE506_AHB-lite/UVM_Verification/tb_top.sv
+Z17 F/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
 !i122 0
-Z27 L0 1 0
-Z28 OL;L;2024.2;79
+Z18 L0 1 0
+Z19 OL;L;2024.2;79
 31
-Z29 !s108 1796037992.000000
-Z30 !s107 /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_test.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Environment.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Cov.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_sb.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_sequence.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_agent.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_mon.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_driver.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Sequencer.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_item.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_types.sv|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|/u/maheshn/ECE506_AHB-lite/UVM_Verification/tb_top.sv|/u/maheshn/ECE506_AHB-lite/RTL/bug_check/AHB_lite_bug_code.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_pkg.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_if.sv|
-Z31 !s90 -sv|-mfcu|-cuname|ahb_cu|-timescale|1ns/1ps|-L|mtiUvm|+incdir+/u/maheshn/ECE506_AHB-lite/UVM_Verification|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_if.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_pkg.sv|/u/maheshn/ECE506_AHB-lite/RTL/bug_check/AHB_lite_bug_code.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/tb_top.sv|
+Z20 !s108 1796038737.000000
+Z21 !s107 /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_test.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Environment.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Cov.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_sb.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_sequence.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_agent.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_mon.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_driver.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Sequencer.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_item.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_types.sv|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|/u/maheshn/ECE506_AHB-lite/UVM_Verification/tb_top.sv|/u/maheshn/ECE506_AHB-lite/RTL/bug_check/AHB_lite_bug_code.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_pkg.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_if.sv|
+Z22 !s90 -sv|-mfcu|-cuname|ahb_cu|-timescale|1ns/1ps|-L|mtiUvm|+incdir+/u/maheshn/ECE506_AHB-lite/UVM_Verification|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_if.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_pkg.sv|/u/maheshn/ECE506_AHB-lite/RTL/bug_check/AHB_lite_bug_code.sv|/u/maheshn/ECE506_AHB-lite/UVM_Verification/tb_top.sv|
 !i113 0
-Z32 o-sv -mfcu -cuname ahb_cu -timescale 1ns/1ps -L mtiUvm -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUPF -L infact
-Z33 !s92 -sv -mfcu -cuname ahb_cu -timescale 1ns/1ps -L mtiUvm +incdir+/u/maheshn/ECE506_AHB-lite/UVM_Verification -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUPF -L infact
-R10
+Z23 o-sv -mfcu -cuname ahb_cu -timescale 1ns/1ps -L mtiUvm -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUPF -L infact
+Z24 !s92 -sv -mfcu -cuname ahb_cu -timescale 1ns/1ps -L mtiUvm +incdir+/u/maheshn/ECE506_AHB-lite/UVM_Verification -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUPF -L infact
+R2
 Yahb_if
-R12
-Z34 !s105 ahb_cu
-Z35 DXx4 work 6 ahb_cu 0 22 cibS]OGJ]A=_7nfYCiJJ20
-R13
-!s110 1796037992
+R3
+Z25 !s105 ahb_cu
+Z26 DXx4 work 6 ahb_cu 0 22 cibS]OGJ]A=_7nfYCiJJ20
+R4
+R7
 !i10b 1
 !s100 ;dO0n<5TX16z_Y_`Ng@oV0
 IKC2ANh6@Vj_mJTF^;3g?50
 S1
-R2
-R17
-R18
-R19
+R1
+R8
+R9
+R10
 !i122 0
 L0 3 0
-Z36 VDg1SIo80bB@j0V0VzS_@n1
-R28
+Z27 VDg1SIo80bB@j0V0VzS_@n1
+R19
 r1
 !s85 0
 31
-R29
-R30
-R31
+R20
+R21
+R22
 !i113 0
-R32
-R33
-R10
+R23
+R24
+R2
 vahb_lite_slave
-R12
-R34
-R35
-R13
-R16
+R3
+R25
+R26
+R4
+R7
 !i10b 1
 !s100 Em?o1?U=hCZD7oFm[T;jL1
 I4BE=mgDBPYZPRi1X^kzAc1
 S1
-R2
-R17
-R22
-R23
-R18
-R19
+R1
+R8
+R13
+R14
+R9
+R10
 !i122 0
 L0 3 88
-R36
-R28
+R27
+R19
 r1
 !s85 0
 31
-R29
-R30
-R31
-!i113 0
-R32
-R33
-R10
-Xahb_pkg
-!i114 1
-!i114 1
-!i114 1
-!i114 1
-!i114 1
-R12
-!s115 ahb_if
-R13
-R14
-R16
-!i10b 1
-!s100 >^3_kNjZ91nV^PR]9Y9jH0
-IU<k`G5GzT_:4NJbn<WO781
-S1
-R2
-w1796037981
 R20
 R21
-R18
-R19
-R26
+R22
+!i113 0
+R23
+R24
+R2
+Xahb_pkg
+!i114 1
+R3
+!s115 ahb_if
+R4
+R5
+R7
+!i10b 1
+!s100 PgYge2@noMkb3=R5lmGo41
+IL@8?hm:V9BHUjIXz3d7n;3
+S1
+R1
+w1796038726
+R11
+R12
+R9
+R10
+R17
 F/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh
 F/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh
 F/pkgs/mentor/questa/2024.2/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh
@@ -191,48 +162,48 @@ F/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Cov.sv
 F/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Environment.sv
 F/u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_test.sv
 !i122 0
-R27
-VU<k`G5GzT_:4NJbn<WO781
-R28
+R18
+VL@8?hm:V9BHUjIXz3d7n;3
+R19
 r1
 !s85 0
 31
-R29
-R30
-R31
+R20
+R21
+R22
 !i113 0
-R32
-R33
-R10
+R23
+R24
+R2
 vtb_top
-R12
-R13
-R14
-R15
-R35
-R16
-R36
+R3
+R4
+R5
+R6
+R26
+R7
+R27
 r1
 !s85 0
 !i10b 1
 !s100 SSFPhNI6JY8;_ECnMZ3gi1
 IU8;iSR2VEYjz6RAhHmZf32
-R34
-S1
-R2
-R17
-R24
 R25
-R18
-R19
+S1
+R1
+R8
+R15
+R16
+R9
+R10
 !i122 0
 L0 4 47
-R28
+R19
 31
-R29
-R30
-R31
+R20
+R21
+R22
 !i113 0
-R32
-R33
-R10
+R23
+R24
+R2

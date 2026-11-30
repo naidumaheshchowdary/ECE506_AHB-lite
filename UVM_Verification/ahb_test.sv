@@ -103,11 +103,14 @@ class ahb_reset_traffic_test extends ahb_test;
       s.start(env.agent.sqr);
       begin
         repeat (n_resets) begin
+          post_rst_seq p;
           repeat ($urandom_range(5, 40)) @(posedge vif.HCLK);
           #($urandom_range(1, 8));                  // anywhere inside the clock cycle
           vif.HRESETn = 1'b0;
           repeat ($urandom_range(1, 3)) @(posedge vif.HCLK);
           #2 vif.HRESETn = 1'b1;
+          p = post_rst_seq::type_id::create("p");
+          p.start(env.agent.sqr);          // recovery check: read every register back after each reset
         end
       end
     join

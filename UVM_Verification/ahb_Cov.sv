@@ -52,6 +52,14 @@ class ahb_coverage extends uvm_subscriber #(ahb_item);
     cp_what : coverpoint what { bins idle = {0}; bins in_read = {1}; bins in_write = {2}; }
   endgroup
 
+  // stale data after reset: a register that held non-zero data when reset hit is read before it is rewritten
+  covergroup cg_stale with function sample(bit [1:0] idx);
+    option.per_instance = 1;
+    cp_idx : coverpoint idx { bins r[4] = {[0:3]}; }
+  endgroup
+  bit nz[4];       // shadow: register idx is non-zero
+  bit stale[4];    // register idx held non-zero data at the last reset and has not been touched since
+
   function new(string name, uvm_component parent);
     super.new(name, parent);
     cg_xfer    = new();
@@ -59,6 +67,7 @@ class ahb_coverage extends uvm_subscriber #(ahb_item);
     cg_illegal = new();
     cg_ignored = new();
     cg_reset   = new();
+    cg_stale   = new();
   endfunction
 
   function void write(ahb_item t);                  // argument must be called 't' in uvm-1.1d
@@ -66,6 +75,7 @@ class ahb_coverage extends uvm_subscriber #(ahb_item);
     cause_e  cause;
     if (t.is_reset) begin
       cg_reset.sample(!t.rst_in_dp ? 0 : (t.rst_wr ? 2 : 1));
+      foreach (nz[i]) begin stale[i] = nz[i]; nz[i] = 1'b0; end
       return;
     end
     if (t.is_ignored) begin
@@ -76,6 +86,15 @@ class ahb_coverage extends uvm_subscriber #(ahb_item);
     cg_xfer.sample(t.hwrite, rg, t.hsize, t.error, t.b2b);
     if (is_legal(t.haddr, t.hsize)) begin
       cg_legal.sample(t.cfg_wait, t.hwrite, t.haddr[3:2]);
+      if (!t.error) begin
+        if (t.hwrite) begin
+          nz[t.haddr[3:2]]    = (t.hwdata != 0);
+          stale[t.haddr[3:2]] = 1'b0;
+        end else if (stale[t.haddr[3:2]]) begin
+          cg_stale.sample(t.haddr[3:2]);
+          stale[t.haddr[3:2]] = 1'b0;
+        end
+      end
     end else begin
       if (in_window(t.haddr))      cause = CAUSE_SIZE_IN_WIN;
       else if (rg == R_NEAR)       cause = (t.hsize == SZ_WORD) ? CAUSE_WORD_NEAR : CAUSE_SIZE_NEAR;
@@ -88,5 +107,6 @@ class ahb_coverage extends uvm_subscriber #(ahb_item);
     `uvm_info("COV", $sformatf("xfer %0.1f%%  legal %0.1f%%  illegal %0.1f%%  ignored %0.1f%%  reset %0.1f%%",
               cg_xfer.get_inst_coverage(), cg_legal.get_inst_coverage(), cg_illegal.get_inst_coverage(),
               cg_ignored.get_inst_coverage(), cg_reset.get_inst_coverage()), UVM_LOW)
+    `uvm_info("COV", $sformatf("stale-after-reset %0.1f%%", cg_stale.get_inst_coverage()), UVM_LOW)
   endfunction
 endclass
