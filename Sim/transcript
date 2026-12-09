@@ -1,7 +1,0 @@
-# vsim -c work.tb_top -L mtiUvm "+UVM_TESTNAME=ahb_reset_traffic_test" "+UVM_NO_RELNOTES" "+NITEMS=200" -sv_seed 1 -do "run -all; quit -f" 
-# Start time: 03:40:53 on Nov 30,2026
-# ** Error (suppressible): (vsim-19) Failed to access library 'work' at "work".
-# No such file or directory. (errno = ENOENT)
-# Error loading design
-# End time: 03:40:53 on Nov 30,2026, Elapsed time: 0:00:00
-# Errors: 1, Warnings: 0

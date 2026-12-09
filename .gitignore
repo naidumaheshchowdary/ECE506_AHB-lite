@@ -18,3 +18,9 @@ work/
 *.wlf
 transcript
 modelsim.ini
+transcript
+*.wlf
+modelsim.ini
+work/
+*.ucdb
+*.log
