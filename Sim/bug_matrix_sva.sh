@@ -1,4 +1,6 @@
 #!/bin/bash
+command -v vsim >/dev/null || { echo "Questa is not on PATH: load it first"; exit 1; }
+command -v vsim >/dev/null || { echo "Questa is not on PATH: load it first"; exit 1; }
 # like bug_matrix.sh, but with the SVA file compiled in. Each cell = scoreboard errors / assertion errors.
 ROOT=~/ECE506_AHB-lite; U=$ROOT/UVM_Verification; R=$ROOT/Results/uvm_sva
 mkdir -p $R; cd $R || exit 1

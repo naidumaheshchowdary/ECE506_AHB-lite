@@ -1,4 +1,6 @@
 #!/bin/bash
+command -v vsim >/dev/null || { echo "Questa is not on PATH: load it first"; exit 1; }
+command -v vsim >/dev/null || { echo "Questa is not on PATH: load it first"; exit 1; }
 # regenerates every number for the report from scratch -> Results/uvm_v2/summary.txt
 ROOT=~/ECE506_AHB-lite; U=$ROOT/UVM_Verification; R=$ROOT/Results/uvm_v2
 mkdir -p $R; cd $R || exit 1
@@ -22,8 +24,10 @@ run2 () {   # test seed nitems mut tag
   run2 ahb_reset_test          1   0 0 rst
   run2 ahb_random_test         1 200 0 rnd1
   run2 ahb_reset_traffic_test  1 200 0 rtr1
+  run2 ahb_random_test         2 200 0 rnd2
+  run2 ahb_reset_traffic_test  2 200 0 rtr2
   vcover merge -out base.ucdb dir.ucdb rst.ucdb >/dev/null 2>&1
-  vcover merge -out imp.ucdb  dir.ucdb rst.ucdb rnd1.ucdb rtr1.ucdb >/dev/null 2>&1
+  vcover merge -out imp.ucdb  dir.ucdb rst.ucdb rnd1.ucdb rnd2.ucdb rtr1.ucdb rtr2.ucdb >/dev/null 2>&1
   echo; echo "### merged functional coverage"
   for f in base imp; do
     echo "$f: $(vcover report -cvg $f.ucdb | grep -E 'TOTAL COVERGROUP|Covergroup Bins' | tr -s ' ' | tr '\n' ' ')"

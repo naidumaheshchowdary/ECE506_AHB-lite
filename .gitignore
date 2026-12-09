@@ -4,3 +4,17 @@ sim/transcript
 sim/vsim.wlf
 sim/filelist_run.f
 *.vcd
+Results/*
+!Results/.gitkeep
+work/
+*.ucdb
+*.wlf
+transcript
+modelsim.ini
+Results/*
+!Results/.gitkeep
+work/
+*.ucdb
+*.wlf
+transcript
+modelsim.ini

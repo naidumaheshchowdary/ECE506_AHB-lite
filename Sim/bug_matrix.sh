@@ -1,4 +1,6 @@
 #!/bin/bash
+command -v vsim >/dev/null || { echo "Questa is not on PATH: load it first"; exit 1; }
+command -v vsim >/dev/null || { echo "Questa is not on PATH: load it first"; exit 1; }
 # which test catches which seeded bug? (needs Results/uvm_v2 compiled with the bug file)
 cd ~/ECE506_AHB-lite/Results/uvm_v2
 catch () {   # test mut nitems

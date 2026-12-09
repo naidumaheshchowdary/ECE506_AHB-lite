@@ -1,3 +1,0 @@
-BEGIN 1:ahb_lite_slave:fast:work
-    regs :  1:tb_smoke:fast:work
-END 

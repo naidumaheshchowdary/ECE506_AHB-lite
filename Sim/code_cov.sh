@@ -1,4 +1,6 @@
 #!/bin/bash
+command -v vsim >/dev/null || { echo "Questa is not on PATH: load it first"; exit 1; }
+command -v vsim >/dev/null || { echo "Questa is not on PATH: load it first"; exit 1; }
 # code coverage of the real DUT: baseline (directed) vs improved (directed + random). Output in Results/uvm_cov/
 ROOT=~/ECE506_AHB-lite; U=$ROOT/UVM_Verification; R=$ROOT/Results/uvm_cov
 mkdir -p $R; cd $R || exit 1

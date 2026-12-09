@@ -1,4 +1,6 @@
 #!/bin/bash
+command -v vsim >/dev/null || { echo "Questa is not on PATH: load it first"; exit 1; }
+command -v vsim >/dev/null || { echo "Questa is not on PATH: load it first"; exit 1; }
 # coverage of the random+reset test versus number of items and number of seeds. Output: cov_vs_effort.csv
 cd ~/ECE506_AHB-lite/Results/uvm_v2
 total () { vcover report -cvg $1 2>/dev/null | grep -o "TOTAL COVERGROUP COVERAGE: [0-9.]*%" | grep -o "[0-9.]*%"; }

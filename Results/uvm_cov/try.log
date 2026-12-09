@@ -1,9 +1,0 @@
-Reading pref.tcl
-
-# 2024.2
-
-# coverage read -dataset imp imp.ucdb
-# imp.ucdb opened as coverage dataset "imp"
-# coverage exclude -srcfile /u/maheshn/ECE506_AHB-lite/RTL/AHB_lite_slave.sv -line 81 -code b
-#  coverage save try.ucdb
-#  quit -f
