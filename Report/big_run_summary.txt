@@ -1,0 +1,22 @@
+ahb_reset_traffic_test +NITEMS=10000 +NRESETS=100, seeds 1-3
+== big_1.log
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Cov.sv(115) @ 212815000: uvm_test_top.env.cov [COV] xfer 100.0%  legal 100.0%  illegal 100.0%  ignored 100.0%  reset 100.0%
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Cov.sv(118) @ 212815000: uvm_test_top.env.cov [COV] stale-after-reset 100.0%  other-slave-waits 100.0%
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_sb.sv(63) @ 212815000: uvm_test_top.env.scb [SB] writes 1989, reads checked 2461, ERROR responses 3489, ignored cycles 2178, resets 101, mismatches 0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+#    Time: 212815 ns  Iteration: 54  Instance: /tb_top
+== big_2.log
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Cov.sv(115) @ 211255000: uvm_test_top.env.cov [COV] xfer 100.0%  legal 100.0%  illegal 100.0%  ignored 100.0%  reset 100.0%
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Cov.sv(118) @ 211255000: uvm_test_top.env.cov [COV] stale-after-reset 100.0%  other-slave-waits 100.0%
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_sb.sv(63) @ 211255000: uvm_test_top.env.scb [SB] writes 1950, reads checked 2344, ERROR responses 3558, ignored cycles 2266, resets 101, mismatches 0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+#    Time: 211255 ns  Iteration: 54  Instance: /tb_top
+== big_3.log
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Cov.sv(115) @ 211315000: uvm_test_top.env.cov [COV] xfer 100.0%  legal 100.0%  illegal 100.0%  ignored 100.0%  reset 100.0%
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_Cov.sv(118) @ 211315000: uvm_test_top.env.cov [COV] stale-after-reset 100.0%  other-slave-waits 100.0%
+# UVM_INFO /u/maheshn/ECE506_AHB-lite/UVM_Verification/ahb_sb.sv(63) @ 211315000: uvm_test_top.env.scb [SB] writes 2019, reads checked 2420, ERROR responses 3532, ignored cycles 2155, resets 101, mismatches 0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+#    Time: 211315 ns  Iteration: 54  Instance: /tb_top
