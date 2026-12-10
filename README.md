@@ -5,7 +5,7 @@ Student: Mahesh Naidu (M.S. ECE) | Supervisor: Dr. Xiaoyu Song | Tools: Questa S
 
 ## Demo video
 
-Screen recording of the full flow (smoke test, directed baseline, constrained-random runs, coverage merge, code coverage waivers, seeded bugs, trade-offs): [Watch the demo video](https://drive.google.com/file/d/1tUVP1hxjESwQ_fzbUawxvAHtXmDOQTW-/view?usp=drive_link)
+Screen recording of the full flow (smoke test, directed baseline, constrained-random runs, coverage merge, code coverage waivers, seeded bugs, trade-offs): [Watch the demo video](https://drive.google.com/drive/folders/1zHD_wsl_qZ3-QljyrUpew-F-fTxyVmMW?usp=drive_link)
 
 ## Goal
 
