@@ -1,7 +1,11 @@
 # AHB-Lite Slave: Coverage-Driven UVM Verification
 
-ECE 506 final project, Portland State University
+ECE 506 final project, Portland State University  
 Student: Mahesh Naidu (M.S. ECE) | Supervisor: Dr. Xiaoyu Song | Tools: Questa Sim 2024.2 (built-in UVM 1.1d)
+
+## Demo video
+
+Screen recording of the full flow (smoke test, directed baseline, constrained-random runs, coverage merge, code coverage waivers, seeded bugs, trade-offs): [Watch the demo video](https://drive.google.com/file/d/1tUVP1hxjESwQ_fzbUawxvAHtXmDOQTW-/view?usp=drive_link)
 
 ## Goal
 
